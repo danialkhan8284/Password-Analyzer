@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Analyzer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Password Strength Checker</h2>
+    
+    <input type="password" id="password" placeholder="Enter password">
+
+    <!-- Button add kiya -->
+    <button onclick="handleCheck()">Check Strength</button>
+
+    <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div id="strength"></div>
+    <ul id="suggestions"></ul>
+</div>
+
+<!-- JS ko hamesha yahan lagao -->
+<script src="script.js"></script>
+
+</body>
+</html>
